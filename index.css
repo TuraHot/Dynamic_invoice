@@ -1,0 +1,44 @@
+*{
+    line-height: 1.5rem;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td{
+    padding-left: 5px;
+    padding-right: 1px;
+}
+
+.headers{
+    padding-left: 20px;
+}
+
+.border-above-below{
+    border-top: 1px solid black;
+    border-left: 1px solid black;
+    border-bottom: 1px solid black;
+    border-right: 1px solid black;
+}
+
+.text-left{
+    text-align: left;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.text-right{
+    text-align: right;
+}
+
+.border-below{
+    border-bottom: 1px solid black;
+}
+
+.no-value{
+    color: red;
+}

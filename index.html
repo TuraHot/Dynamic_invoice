@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invoice</title>
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+    <!-- <div class="text-center">67147511 ธุรานนท์ ห่อทอง</div> -->
+    <!-- header -->
+    <div class="headers">
+      <img id="invoice-img" src="./images/invoice.png" alt="" />
+    </div>
+    <!-- bill information -->
+    <table>
+      <tr>
+        <td>
+          Date: <span class="no-value" id="invoice-date">______________</span><br /><br />
+          <b>Bill To:</b><br />
+          <span class="no-value" id="bill-to-name">[Client's Name/Company Name]</span><br />
+          <span class="no-value" id="bill-to-address">[Address] <br></span>
+          <span id="bill-to-address2"><span class="no-value" id="bill-to-city">[City]</span>, <span class="no-value" id="bill-to-state">[State]</span>, <span class="no-value" id="bill-to-zip-code">[ZipCode]</span></span><br />
+          <span class="no-value" id="bill-to-phone-no">[Phone]</span>
+        </td>
+        <td>
+          Invoice #: <span class="no-value" id="invoice-no">______________</span><br /><br />
+          <b>Ship To:</b><br />
+          <span class="no-value" id="ship-to-name">[Client's Name/Company Name]</span><br />
+          <span class="no-value" id="ship-to-address">[Address] <br></span>
+          <span id="ship-to-address2"><span class="no-value" id="ship-to-city">[City]</span>, <span class="no-value" id="ship-to-state">[State]</span>, <span class="no-value" id="ship-to-zip-code">[ZipCode]</span></span><br />
+          <span class="no-value" id="ship-to-phone-no">[Phone]</span>
+        </td>
+      </tr>
+    </table>
+    <br />
+    <!-- table -->
+    <table>
+      <thead>
+        <th class="border-above-below text-left" style="padding-left: 20px">Description</th>
+        <th class="border-above-below text-center" width="90px">Quantity</th>
+        <th class="border-above-below text-center" width="110px">Unit Price</th>
+        <th class="border-above-below text-center" width="110px">Amount</th>
+      </thead>
+      <tbody id="table">
+        <td class="border-above-below no-value">[DATA]</td>
+        <td class="border-above-below text-center no-value">[QUANTITY]</td>
+        <td class="border-above-below text-right no-value">[PRICE]</td>
+        <td class="border-above-below text-right no-value">[AMOUNT]</td>
+      </tbody>
+      </table>
+      <table id="total-table">
+      </table>
+      
+    
+    <!-- comment -->
+    <br>
+    <b>
+        Comment or Special Instructions:
+    </b>
+    <div id="comment" class="no-value">
+        _________________________________________________________________________ 
+    </div>
+    <!-- footer -->
+    <br>
+        <i class="text-center">
+            <div>
+                If you have any concerns regarding this invoice, please contact
+            </div>
+            <div>
+                <span id="contact"><span class="no-value" id="contact-name">[Name]</span>, <span class="no-value" id="contact-phone-no">[Phone]</span>, <span class="no-value" id="contact-email">[E-mail]</span></span><br />
+            </div>
+            <div>
+                THANK YOU FOR YOUR BUSSINESS
+            </div>
+        </i>
+        <!-- <script src="index.js"></script>
+        <script src="data.js"></script>
+  </body> -->
+</html>
